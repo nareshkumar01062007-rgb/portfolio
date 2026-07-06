@@ -152,4 +152,13 @@ export const CERTIFICATES: Certificate[] = [
     imageUrl: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
     verifyUrl: "/resume.pdf"
   }
+  {
+    
+  id: "html-css-tamil",
+  name: "HTML & CSS in Tamil",
+  issuer: "GUVI | HCL",
+  verifyUrl: "https://www.guvi.in/share-certificate/7B17e3R28h383yk89r",
+  imageUrl: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80"
+},
+  }
 ];
