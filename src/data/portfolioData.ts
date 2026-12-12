@@ -2,8 +2,8 @@ import { Project, Certificate, ExperienceItem, EducationItem, AchievementItem } 
 
 export const PERSONAL_INFO = {
   name: "Naresh Kumar R J",
-  title: "Web Developer",
-  email: "nareshkumar01062007@gmail.com",
+  title: "B.Tech AIML Student",
+  email: "nareshkumarrj84@gmail.com",
   phone: "8148275107",
   location: "Chennai, Tamil Nadu",
   summary: "Aspiring Web Developer and B.Tech AIML student with hands-on experience in developing 3+ websites using HTML5, CSS3, JavaScript, Python, Git, and GitHub. Experienced in building responsive websites and web applications through academic and internship projects. Passionate about problem-solving, continuous learning, and developing user-friendly digital solutions.",
@@ -22,42 +22,11 @@ export const SKILLS = [
   { category: "Professional", items: ["Problem Solving", "Communication", "Team Collaboration"] }
 ];
 
-export const SERVICES = [
-  {
-    title: "Business Website",
-    description: "High-performance, modern, and customized websites tailored for your brand to build trust and convert visitors into active customers."
-  },
-  {
-    title: "Portfolio Website",
-    description: "Stunning, high-contrast digital portfolios designed with elegant typography, smooth animations, and optimized layout to land clients."
-  },
-  {
-    title: "Landing Page",
-    description: "Highly optimized single-page layouts focused purely on high conversion rates, fast load times, and engaging call-to-actions."
-  },
-  {
-    title: "E-Commerce Website",
-    description: "Fully responsive online stores with smooth user journeys, clear product grids, secure feeling flows, and integrated communication links."
-  },
-  {
-    title: "Website Redesign",
-    description: "Breathe new life into your outdated website with fresh visuals, improved page speed, fluid mobile responsive layout, and modern UX."
-  },
-  {
-    title: "Responsive Website Development",
-    description: "Ensuring your website looks pixel-perfect, readable, and highly interactive across all mobile devices, tablets, and large screens."
-  },
-  {
-    title: "Bug Fixing & Speed Optimization",
-    description: "Diagnosing performance issues, resolving layouts alignment, correcting broken JavaScript events, and speeding up load times."
-  }
-];
-
 export const PROJECTS: Project[] = [
   {
     id: "personal-portfolio",
-    title: "Premium AI-Powered Portfolio",
-    description: "A highly interactive, fast, and SEO-optimized professional portfolio website featuring standard-compliant dark mode, modern typography (Space Grotesk & Inter), dynamic contact pipelines, and fluid motion transitions.",
+    title: "Personal Portfolio",
+    description: "A responsive portfolio built with React and Vite to present my projects, experience and technical skills.",
     tags: ["React", "Vite", "Tailwind CSS", "Motion", "Express"],
     imageUrl: "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80",
     githubUrl: "https://github.com/nareshkumar01062007-rgb",
@@ -66,7 +35,7 @@ export const PROJECTS: Project[] = [
   {
     id: "waste-paper-mart",
     title: "RH Waste Paper Mart",
-    description: "A professional and highly responsive web platform developed for RH Waste Paper Mart. It features an intuitive user interface, streamlined navigation, and direct service request pipelines designed to simplify local waste management and paper recycling operations.",
+    description: "A responsive website for a local paper recycling business, with clear service information and contact options.",
     tags: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
     imageUrl: "https://images.unsplash.com/photo-1616401784845-180882ba9ba8?auto=format&fit=crop&w=800&q=80",
     githubUrl: "https://github.com/nareshkumar01062007-rgb",
@@ -75,7 +44,7 @@ export const PROJECTS: Project[] = [
   {
     id: "stopwatch",
     title: "Interactive Stopwatch App",
-    description: "A sleek, web-based digital stopwatch application with precision timing, lap records management, beautiful dark theme, and fluid touch controls for athletic or productivity tracking.",
+    description: "A browser stopwatch with timing controls and lap records.",
     tags: ["HTML5", "CSS3", "JavaScript", "Interactivity"],
     imageUrl: "https://images.unsplash.com/photo-1508962914676-134849a727f0?auto=format&fit=crop&w=800&q=80",
     githubUrl: "https://github.com/nareshkumar01062007-rgb", // Placeholder
@@ -150,7 +119,7 @@ export const CERTIFICATES: Certificate[] = [
     name: "Web Development Internship",
     issuer: "PRODIGY-INFOTECH",
     imageUrl: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80",
-    verifyUrl: "/resume.pdf"
+    verifyUrl: "/prodigy-certificate.jpeg"
   },
   {
     
